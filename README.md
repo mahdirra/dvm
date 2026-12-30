@@ -10,6 +10,14 @@
 
 ## Installation
 
+### Using Cargo
+
+Install the latest release directly from GitHub:
+
+  ```bash
+  cargo install --git https://github.com/mahdirra/dvm.git --tag v0.1.0
+  ```
+
 ### From Source
 
 1. Clone this repository.
