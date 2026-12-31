@@ -1,24 +1,20 @@
-<h1 align="center">DVM</h1>
-  
-<p align="center">
-  A simple Desktop Visibility Manager for Linux.
-</p>
+# XEntry
 
-<p align="center">
-  <img alt="GitHub License" src="https://img.shields.io/github/license/mahdirra/dvm">
-</p>
+*A lightweight CLI tool to manage desktop application visibility on Linux, using the XDG Desktop Entry standard.*
+
+![GitHub License](https://img.shields.io/github/license/mahdirra/xentry)
 
 ## Installation
 
-### Using Cargo
+#### Using Cargo
 
-Install the latest release directly from GitHub:
+Install version `v0.1.0` directly from GitHub:
 
   ```bash
-  cargo install --git https://github.com/mahdirra/dvm.git --tag v0.1.0
+  cargo install --git https://github.com/mahdirra/xentry.git --tag v0.1.0
   ```
 
-### From Source
+#### From Source
 
 1. Clone this repository.
 2. Open the project directory.
@@ -35,35 +31,42 @@ Make sure `~/.cargo/bin` is included in your `PATH`.
 List visible applications:
 
 ```bash
-dvm list
+xentry list
 ```
 
 Include hidden applications:
 
 ```bash
-dvm list -a
+xentry list -a
 ```
 
 Hide an application:
 
 ```bash
-dvm hide firefox.desktop
+xentry hide firefox.desktop
 ```
 
 Show an application:
 
 ```bash
-dvm show firefox.desktop
+xentry show firefox.desktop
 ```
 
 Display help:
 
 ```bash
-dvm --help
+xentry --help
 ```
 
 Display version:
 
 ```bash
-dvm --version
+xentry --version
 ```
+
+## Notes
+
+- Root privileges are not required.
+- Original system `.desktop` files are left untouched.
+- Hidden application entries are stored in the user's local applications directory.
+- **XEntry** follows the **XDG** Base Directory Specification when locating desktop entries.

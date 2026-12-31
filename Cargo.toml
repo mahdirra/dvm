@@ -1,6 +1,16 @@
 [package]
-name = "dvm"
+name = "xentry"
 version = "0.1.0"
+description = "A lightweight CLI tool for managing desktop application visibility on Linux using XDG."
+license = "MIT"
+repository = "https://github.com/mahdirra/xentry"
+readme = "README.md"
+keywords = ["linux", "desktop", "cli", "xdg"]
+categories = ["command-line-utilities"]
 edition = "2024"
+
+[[bin]]
+name = "xentry"
+path = "src/main.rs"
 
 [dependencies]

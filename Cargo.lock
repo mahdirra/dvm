@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "dvm"
+name = "xentry"
 version = "0.1.0"
