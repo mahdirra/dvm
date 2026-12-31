@@ -2,7 +2,10 @@
 
 *A lightweight CLI tool to manage desktop application visibility on Linux, using the XDG Desktop Entry standard.*
 
-![GitHub License](https://img.shields.io/github/license/mahdirra/xentry)
+[![GitHub License](https://img.shields.io/github/license/mahdirra/xentry)](LICENSE)
+[![Crates.io Version](https://img.shields.io/crates/v/xentry)](https://crates.io/crates/xentry)
+[![Crates.io Total Downloads](https://img.shields.io/crates/d/xentry)](https://crates.io/crates/xentry)
+
 
 ## Installation
 
