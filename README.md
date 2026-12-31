@@ -7,12 +7,9 @@
 ## Installation
 
 #### Using Cargo
-
-Install version `v0.1.0` directly from GitHub:
-
-  ```bash
-  cargo install --git https://github.com/mahdirra/xentry.git --tag v0.1.0
-  ```
+```bash
+cargo install xentry
+```
 
 #### From Source
 
