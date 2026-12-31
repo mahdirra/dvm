@@ -1,7 +1,7 @@
 [package]
 name = "xentry"
 version = "0.1.0"
-description = "A lightweight CLI tool for managing desktop application visibility on Linux using XDG."
+description = "A lightweight CLI tool to manage desktop application visibility on Linux, using the XDG Desktop Entry standard."
 license = "MIT"
 repository = "https://github.com/mahdirra/xentry"
 readme = "README.md"
